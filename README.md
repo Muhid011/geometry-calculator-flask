@@ -1,4 +1,4 @@
-INET 4031 Geometry Application
+#INET 4031 Geometry Application
 Simple Python Flask web application for INET 4031
 The "Geometry Calculator" Application
 This repository contains a basic web application built with Python Flask. Learn more about Flask here: https://flask.palletsprojects.com/
